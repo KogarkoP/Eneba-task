@@ -41,6 +41,8 @@ app.use((_req, res) => {
   });
 });
 
-app.listen(process.env.PORT, () => {
-  console.log(`Server started om port: ${process.env.PORT}`);
+const PORT = process.env.PORT || PORT;
+
+app.listen(PORT, () => {
+  console.log(`Server started om port: ${PORT}`);
 });
